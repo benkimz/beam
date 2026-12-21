@@ -7,7 +7,7 @@
 #   docker run --rm php:8.3-apache php -r 'echo PHP_VERSION;'                 # 8.3.x
 # then set FROM to php:<8.3.x>-apache@sha256:<digest>, keep CI's setup-php on the
 # same minor, and run CI.
-FROM php:8.3.36-apache@sha256:a800bbd2c0aa322702259ed475556b2cbc311076a8d3c4bba9bfe96838745472
+FROM php:8.3.38-apache@sha256:91e3ee0ca412efea51b5d3f574723ab7995a7cb95a2f945dbea11872c1064c6a
 
 RUN a2enmod rewrite headers \
  && a2disconf other-vhosts-access-log \
